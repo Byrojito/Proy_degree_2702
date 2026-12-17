@@ -1,0 +1,24 @@
+\babel@toc {spanish}{}\relax 
+\contentsline {section}{\numberline {1}Cómo usar este documento}{3}{section.1}%
+\contentsline {section}{\numberline {2}Panorama por sub-ramas}{3}{section.2}%
+\contentsline {section}{\numberline {3}eBPF y seguridad del kernel}{4}{section.3}%
+\contentsline {section}{\numberline {4}Infraestructura crítica de Internet (BGP, RPKI, DNS, QUIC)}{4}{section.4}%
+\contentsline {section}{\numberline {5}Criptografía post-cuántica en transporte}{5}{section.5}%
+\contentsline {section}{\numberline {6}Aislamiento de cargas: microVMs, gVisor, agentes de IA}{6}{section.6}%
+\contentsline {section}{\numberline {7}Kubernetes, IaC y LLM}{7}{section.7}%
+\contentsline {section}{\numberline {8}Moving Target Defense}{7}{section.8}%
+\contentsline {section}{\numberline {9}Cómputo confidencial, GPU y verificación}{8}{section.9}%
+\contentsline {section}{\numberline {10}CI/CD y cadena de suministro de software e IA}{9}{section.10}%
+\contentsline {section}{\numberline {11}Escapes de sandbox y descubrimiento autónomo de vulnerabilidades}{10}{section.11}%
+\contentsline {section}{\numberline {12}Nueva ola eBPF, WebAssembly, GPU/RDMA y hardware}{11}{section.12}%
+\contentsline {section}{\numberline {13}Identidad, Passkeys, BGP ASPA, DNSSEC y privacidad}{12}{section.13}%
+\contentsline {section}{\numberline {14}OT/ICS, energía, vehículos y aviación}{13}{section.14}%
+\contentsline {section}{\numberline {15}Colombia y Latinoamérica}{14}{section.15}%
+\contentsline {section}{\numberline {16}Cripto-agilidad y PQC en 2027}{15}{section.16}%
+\contentsline {section}{\numberline {17}Contención y respuesta frente a agentes autónomos}{16}{section.17}%
+\contentsline {section}{\numberline {18}Diez contextos de evaluación}{18}{section.18}%
+\contentsline {section}{\numberline {19}Calendario hacia 2027-2}{18}{section.19}%
+\contentsline {section}{\numberline {20}Bancos de prueba gratuitos}{19}{section.20}%
+\contentsline {section}{\numberline {21}Cómo elegir una idea}{20}{section.21}%
+\contentsline {section}{\numberline {22}Reglas de rigor}{20}{section.22}%
+\contentsline {section}{\numberline {23}Qué verifiqué y qué no (17 de diciembre de 2026)}{20}{section.23}%

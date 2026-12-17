@@ -3,7 +3,7 @@
 \usepackage[T1]{fontenc}
 \IfFileExists{spanish.ldf}{\usepackage[spanish]{babel}}{}
 \usepackage[margin=2.5cm]{geometry}
-\usepackage{booktabs,longtable,enumitem,hyperref}
+\usepackage{array,booktabs,longtable,enumitem,hyperref}
 \hypersetup{colorlinks=true,linkcolor=black,urlcolor=black}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{4pt}
@@ -32,7 +32,7 @@ Contiene 15 sub-ramas y 69 ideas concretas, 10 contextos de evaluación, un cale
 Versión 3: en esta versión busqué en la web y corregí tres cosas importantes. (1) El plazo del directorio de Finanzas Abiertas en Colombia se movió del 8 de abril al 7 de octubre de 2027. (2) El kernel de Linux ya tiene firma de programas BPF, así que la idea 1.2 cambió. (3) Chrome planea certificados post-cuánticos basados en Merkle Tree Certificates y no en cadenas X.509 con ML-DSA, lo que cambia la idea 3.3 y abre la idea 14.3. Las fuentes están en la sección final.
 
 \section{Panorama por sub-ramas}
-\begin{longtable}{p{4.2cm}p{4.3cm}p{6cm}}
+\begin{longtable}{>{\raggedright\arraybackslash}p{4.2cm}>{\raggedright\arraybackslash}p{4.3cm}>{\raggedright\arraybackslash}p{6cm}}
 \toprule
 \textbf{Sub-rama} & \textbf{Tipo de tesis} & \textbf{Laboratorio} \\\midrule\endhead
 1. eBPF y kernel Linux & Herramienta, análisis & Laptop Linux, VM con KVM \\
